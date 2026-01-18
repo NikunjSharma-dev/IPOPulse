@@ -4,3 +4,4 @@
 - `2026-01-16 15:27:27 +0530` — minor cleanup
 - `2026-01-18 17:39:04 +0530` — add drhp summary benchmark notes
 - `2026-01-18 17:51:01 +0530` — simplify config handling
+- `2026-01-18 18:20:51 +0530` — refactor helper logic
