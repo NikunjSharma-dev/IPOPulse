@@ -2,3 +2,4 @@
 
 - `2026-01-12 15:40:37 +0530` — update notes
 - `2026-01-16 15:27:27 +0530` — minor cleanup
+- `2026-01-18 17:39:04 +0530` — add drhp summary benchmark notes
