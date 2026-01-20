@@ -8,3 +8,4 @@
 - `2026-01-18 18:36:35 +0530` — update rss ingestion retry logic
 - `2026-01-20 12:44:08 +0530` — misc updates
 - `2026-01-20 14:09:32 +0530` — refactor helper logic
+- `2026-01-20 15:14:52 +0530` — clean up terminal dashboard layout
