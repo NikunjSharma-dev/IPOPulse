@@ -12,3 +12,4 @@
 - `2026-01-20 15:47:23 +0530` — tune finbert source authority weights
 - `2026-01-20 16:12:42 +0530` — fix edge case
 - `2026-01-20 16:50:36 +0530` — update todo checklist
+- `2026-01-22 14:20:07 +0530` — tune finbert source authority weights
