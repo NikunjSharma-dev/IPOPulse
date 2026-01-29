@@ -26,3 +26,4 @@
 - `2026-01-29 13:29:07 +0530` — tune finbert source authority weights
 - `2026-01-29 14:01:40 +0530` — polish documentation notes
 - `2026-01-29 14:47:42 +0530` — update notes
+- `2026-01-29 15:35:35 +0530` — update todo checklist
