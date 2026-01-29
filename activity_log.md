@@ -25,3 +25,4 @@
 - `2026-01-29 13:15:58 +0530` — add drhp summary benchmark notes
 - `2026-01-29 13:29:07 +0530` — tune finbert source authority weights
 - `2026-01-29 14:01:40 +0530` — polish documentation notes
+- `2026-01-29 14:47:42 +0530` — update notes
