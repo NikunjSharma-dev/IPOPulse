@@ -29,3 +29,4 @@
 - `2026-01-29 15:35:35 +0530` — update todo checklist
 - `2026-01-29 16:33:47 +0530` — fix off-by-one bug
 - `2026-01-30 13:27:22 +0530` — clean up terminal dashboard layout
+- `2026-01-30 14:30:42 +0530` — simplify config handling
