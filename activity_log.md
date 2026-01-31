@@ -32,3 +32,4 @@
 - `2026-01-30 14:30:42 +0530` — simplify config handling
 - `2026-01-30 15:51:37 +0530` — refine sentiment velocity window
 - `2026-01-31 10:02:59 +0530` — update notes
+- `2026-01-31 11:09:22 +0530` — refactor helper logic
