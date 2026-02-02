@@ -35,3 +35,4 @@
 - `2026-01-31 11:09:22 +0530` — refactor helper logic
 - `2026-01-31 12:27:38 +0530` — clean up terminal dashboard layout
 - `2026-01-31 13:11:56 +0530` — adjust logging output
+- `2026-02-02 15:17:55 +0530` — fix off-by-one bug
