@@ -38,3 +38,4 @@
 - `2026-02-02 15:17:55 +0530` — fix off-by-one bug
 - `2026-02-02 16:24:23 +0530` — fix edge case
 - `2026-02-02 17:05:27 +0530` — clean up formatting
+- `2026-02-03 11:39:55 +0530` — tighten validation checks
