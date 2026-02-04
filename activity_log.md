@@ -46,3 +46,4 @@
 - `2026-02-04 16:01:15 +0530` — refactor helper logic
 - `2026-02-04 16:07:11 +0530` — polish documentation notes
 - `2026-02-04 17:11:38 +0530` — refactor helper logic
+- `2026-02-04 18:32:51 +0530` — tune finbert source authority weights
