@@ -49,3 +49,4 @@
 - `2026-02-04 18:32:51 +0530` — tune finbert source authority weights
 - `2026-02-04 18:45:36 +0530` — update todo checklist
 - `2026-02-05 10:54:29 +0530` — refine sentiment velocity window
+- `2026-02-05 11:30:07 +0530` — add drhp summary benchmark notes
