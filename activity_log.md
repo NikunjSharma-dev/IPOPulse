@@ -52,3 +52,4 @@
 - `2026-02-05 11:30:07 +0530` — add drhp summary benchmark notes
 - `2026-02-06 12:47:36 +0530` — simplify config handling
 - `2026-02-06 13:06:12 +0530` — fix off-by-one bug
+- `2026-02-06 14:25:40 +0530` — clean up terminal dashboard layout
