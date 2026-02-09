@@ -57,3 +57,4 @@
 - `2026-02-06 16:38:09 +0530` — clean up terminal dashboard layout
 - `2026-02-06 17:03:02 +0530` — reorganize module structure
 - `2026-02-06 18:05:33 +0530` — tune finbert source authority weights
+- `2026-02-09 09:39:32 +0530` — adjust xgboost listing gain features
