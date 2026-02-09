@@ -59,3 +59,4 @@
 - `2026-02-06 18:05:33 +0530` — tune finbert source authority weights
 - `2026-02-09 09:39:32 +0530` — adjust xgboost listing gain features
 - `2026-02-09 10:47:40 +0530` — tighten validation checks
+- `2026-02-09 11:33:30 +0530` — update rss ingestion retry logic
