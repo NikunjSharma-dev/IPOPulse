@@ -61,3 +61,4 @@
 - `2026-02-09 10:47:40 +0530` — tighten validation checks
 - `2026-02-09 11:33:30 +0530` — update rss ingestion retry logic
 - `2026-02-09 12:20:16 +0530` — improve error messages
+- `2026-02-09 13:20:33 +0530` — add benchmark notes
