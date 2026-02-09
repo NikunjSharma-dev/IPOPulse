@@ -60,3 +60,4 @@
 - `2026-02-09 09:39:32 +0530` — adjust xgboost listing gain features
 - `2026-02-09 10:47:40 +0530` — tighten validation checks
 - `2026-02-09 11:33:30 +0530` — update rss ingestion retry logic
+- `2026-02-09 12:20:16 +0530` — improve error messages
