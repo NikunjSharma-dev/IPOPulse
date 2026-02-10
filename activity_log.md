@@ -77,3 +77,4 @@
 - `2026-02-10 16:54:02 +0530` — update rss ingestion retry logic
 - `2026-02-10 17:53:57 +0530` — add benchmark notes
 - `2026-02-10 18:10:18 +0530` — minor cleanup
+- `2026-02-10 19:26:50 +0530` — fix off-by-one bug
