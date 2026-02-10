@@ -71,3 +71,4 @@
 - `2026-02-10 11:46:44 +0530` — polish documentation notes
 - `2026-02-10 12:28:16 +0530` — adjust logging output
 - `2026-02-10 13:16:36 +0530` — adjust xgboost listing gain features
+- `2026-02-10 14:33:30 +0530` — tighten validation checks
