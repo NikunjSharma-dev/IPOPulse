@@ -75,3 +75,4 @@
 - `2026-02-10 15:48:16 +0530` — simplify config handling
 - `2026-02-10 15:57:54 +0530` — improve error messages
 - `2026-02-10 16:54:02 +0530` — update rss ingestion retry logic
+- `2026-02-10 17:53:57 +0530` — add benchmark notes
