@@ -68,3 +68,4 @@
 - `2026-02-09 16:10:00 +0530` — add drhp summary benchmark notes
 - `2026-02-09 17:32:08 +0530` — misc updates
 - `2026-02-10 11:32:27 +0530` — update rss ingestion retry logic
+- `2026-02-10 11:46:44 +0530` — polish documentation notes
