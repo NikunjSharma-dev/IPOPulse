@@ -73,3 +73,4 @@
 - `2026-02-10 13:16:36 +0530` — adjust xgboost listing gain features
 - `2026-02-10 14:33:30 +0530` — tighten validation checks
 - `2026-02-10 15:48:16 +0530` — simplify config handling
+- `2026-02-10 15:57:54 +0530` — improve error messages
