@@ -74,3 +74,4 @@
 - `2026-02-10 14:33:30 +0530` — tighten validation checks
 - `2026-02-10 15:48:16 +0530` — simplify config handling
 - `2026-02-10 15:57:54 +0530` — improve error messages
+- `2026-02-10 16:54:02 +0530` — update rss ingestion retry logic
