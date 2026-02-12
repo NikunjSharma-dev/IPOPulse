@@ -81,3 +81,4 @@
 - `2026-02-12 11:47:36 +0530` — simplify config handling
 - `2026-02-12 12:20:04 +0530` — add drhp summary benchmark notes
 - `2026-02-12 12:31:17 +0530` — adjust xgboost listing gain features
+- `2026-02-12 13:50:55 +0530` — clean up formatting
