@@ -78,3 +78,4 @@
 - `2026-02-10 17:53:57 +0530` — add benchmark notes
 - `2026-02-10 18:10:18 +0530` — minor cleanup
 - `2026-02-10 19:26:50 +0530` — fix off-by-one bug
+- `2026-02-12 11:47:36 +0530` — simplify config handling
