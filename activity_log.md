@@ -84,3 +84,4 @@
 - `2026-02-12 13:50:55 +0530` — clean up formatting
 - `2026-02-12 14:19:39 +0530` — fix edge case
 - `2026-02-12 14:38:50 +0530` — adjust xgboost listing gain features
+- `2026-02-12 15:50:11 +0530` — fix off-by-one bug
