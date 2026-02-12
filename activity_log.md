@@ -86,3 +86,4 @@
 - `2026-02-12 14:38:50 +0530` — adjust xgboost listing gain features
 - `2026-02-12 15:50:11 +0530` — fix off-by-one bug
 - `2026-02-12 16:07:07 +0530` — update rss ingestion retry logic
+- `2026-02-12 17:06:04 +0530` — polish documentation notes
