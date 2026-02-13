@@ -93,3 +93,4 @@
 - `2026-02-13 14:33:18 +0530` — update rss ingestion retry logic
 - `2026-02-13 15:21:29 +0530` — improve error messages
 - `2026-02-13 16:43:15 +0530` — clean up terminal dashboard layout
+- `2026-02-13 16:55:32 +0530` — tune finbert source authority weights
