@@ -92,3 +92,4 @@
 - `2026-02-12 19:05:49 +0530` — misc updates
 - `2026-02-13 14:33:18 +0530` — update rss ingestion retry logic
 - `2026-02-13 15:21:29 +0530` — improve error messages
+- `2026-02-13 16:43:15 +0530` — clean up terminal dashboard layout
