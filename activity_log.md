@@ -96,3 +96,4 @@
 - `2026-02-13 16:55:32 +0530` — tune finbert source authority weights
 - `2026-02-13 17:39:28 +0530` — reorganize module structure
 - `2026-02-13 18:02:24 +0530` — refine sentiment velocity window
+- `2026-02-13 19:10:07 +0530` — adjust logging output
