@@ -101,3 +101,4 @@
 - `2026-02-13 19:46:44 +0530` — misc updates
 - `2026-02-14 13:10:20 +0530` — adjust xgboost listing gain features
 - `2026-02-14 15:20:02 +0530` — update notes
+- `2026-02-14 16:13:36 +0530` — improve error messages
