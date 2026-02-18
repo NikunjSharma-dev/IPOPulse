@@ -110,3 +110,4 @@
 - `2026-02-18 17:21:07 +0530` — tighten validation checks
 - `2026-02-18 18:08:49 +0530` — add benchmark notes
 - `2026-02-18 19:38:32 +0530` — tune finbert source authority weights
+- `2026-02-18 19:54:00 +0530` — clean up formatting
