@@ -112,3 +112,4 @@
 - `2026-02-18 19:38:32 +0530` — tune finbert source authority weights
 - `2026-02-18 19:54:00 +0530` — clean up formatting
 - `2026-02-23 11:32:26 +0530` — update rss ingestion retry logic
+- `2026-02-23 12:51:16 +0530` — fix off-by-one bug
