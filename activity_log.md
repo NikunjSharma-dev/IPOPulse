@@ -119,3 +119,4 @@
 - `2026-02-25 17:56:44 +0530` — adjust xgboost listing gain features
 - `2026-02-25 19:02:07 +0530` — add drhp summary benchmark notes
 - `2026-02-25 19:13:39 +0530` — clean up terminal dashboard layout
+- `2026-02-25 20:14:22 +0530` — update rss ingestion retry logic
