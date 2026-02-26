@@ -126,3 +126,4 @@
 - `2026-02-26 11:16:36 +0530` — tune finbert source authority weights
 - `2026-02-26 12:10:55 +0530` — add drhp summary benchmark notes
 - `2026-02-26 14:28:22 +0530` — refine sentiment velocity window
+- `2026-02-26 14:58:42 +0530` — adjust logging output
