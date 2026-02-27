@@ -128,3 +128,4 @@
 - `2026-02-26 14:28:22 +0530` — refine sentiment velocity window
 - `2026-02-26 14:58:42 +0530` — adjust logging output
 - `2026-02-27 19:05:27 +0530` — reorganize module structure
+- `2026-02-27 19:56:11 +0530` — tune finbert source authority weights
