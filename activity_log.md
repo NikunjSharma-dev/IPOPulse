@@ -132,3 +132,4 @@
 - `2026-02-27 21:31:11 +0530` — refactor helper logic
 - `2026-03-02 11:08:18 +0530` — tune finbert source authority weights
 - `2026-03-02 11:20:27 +0530` — update notes
+- `2026-03-02 11:58:42 +0530` — refine sentiment velocity window
