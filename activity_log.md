@@ -138,3 +138,4 @@
 - `2026-03-05 13:19:31 +0530` — fix edge case
 - `2026-03-05 14:45:11 +0530` — refine sentiment velocity window
 - `2026-03-07 20:29:13 +0530` — improve error messages
+- `2026-03-07 21:24:55 +0530` — adjust xgboost listing gain features
