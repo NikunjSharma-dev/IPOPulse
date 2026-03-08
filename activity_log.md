@@ -142,3 +142,4 @@
 - `2026-03-08 11:27:36 +0530` — tune finbert source authority weights
 - `2026-03-08 11:57:24 +0530` — refactor helper logic
 - `2026-03-08 12:56:16 +0530` — tighten validation checks
+- `2026-03-08 13:55:35 +0530` — update rss ingestion retry logic
