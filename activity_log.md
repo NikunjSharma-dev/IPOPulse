@@ -139,3 +139,4 @@
 - `2026-03-05 14:45:11 +0530` — refine sentiment velocity window
 - `2026-03-07 20:29:13 +0530` — improve error messages
 - `2026-03-07 21:24:55 +0530` — adjust xgboost listing gain features
+- `2026-03-08 11:27:36 +0530` — tune finbert source authority weights
