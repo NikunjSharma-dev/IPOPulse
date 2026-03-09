@@ -150,3 +150,4 @@
 - `2026-03-09 13:13:13 +0530` — improve error messages
 - `2026-03-09 13:32:24 +0530` — adjust logging output
 - `2026-03-09 14:34:21 +0530` — update notes
+- `2026-03-09 15:39:06 +0530` — add drhp summary benchmark notes
