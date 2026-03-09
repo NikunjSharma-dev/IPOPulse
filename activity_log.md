@@ -147,3 +147,4 @@
 - `2026-03-09 10:36:59 +0530` — minor cleanup
 - `2026-03-09 11:27:44 +0530` — adjust xgboost listing gain features
 - `2026-03-09 12:49:51 +0530` — minor cleanup
+- `2026-03-09 13:13:13 +0530` — improve error messages
