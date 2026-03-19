@@ -153,3 +153,4 @@
 - `2026-03-09 15:39:06 +0530` — add drhp summary benchmark notes
 - `2026-03-09 16:44:02 +0530` — tune finbert source authority weights
 - `2026-03-19 15:44:29 +0530` — adjust xgboost listing gain features
+- `2026-03-19 17:05:40 +0530` — update rss ingestion retry logic
