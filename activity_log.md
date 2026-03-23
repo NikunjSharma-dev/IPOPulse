@@ -161,3 +161,4 @@
 - `2026-03-23 11:18:04 +0530` — update todo checklist
 - `2026-03-23 11:53:42 +0530` — polish documentation notes
 - `2026-03-23 12:48:40 +0530` — refine sentiment velocity window
+- `2026-03-23 13:39:19 +0530` — add benchmark notes
