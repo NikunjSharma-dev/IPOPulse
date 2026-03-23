@@ -159,3 +159,4 @@
 - `2026-03-20 15:34:26 +0530` — minor cleanup
 - `2026-03-20 16:04:40 +0530` — add benchmark notes
 - `2026-03-23 11:18:04 +0530` — update todo checklist
+- `2026-03-23 11:53:42 +0530` — polish documentation notes
