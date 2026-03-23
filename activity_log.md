@@ -158,3 +158,4 @@
 - `2026-03-20 14:12:06 +0530` — adjust xgboost listing gain features
 - `2026-03-20 15:34:26 +0530` — minor cleanup
 - `2026-03-20 16:04:40 +0530` — add benchmark notes
+- `2026-03-23 11:18:04 +0530` — update todo checklist
