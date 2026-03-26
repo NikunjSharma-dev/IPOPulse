@@ -176,3 +176,4 @@
 - `2026-03-24 18:06:29 +0530` — add benchmark notes
 - `2026-03-24 18:45:28 +0530` — polish documentation notes
 - `2026-03-26 12:19:58 +0530` — clean up formatting
+- `2026-03-26 12:47:11 +0530` — update notes
