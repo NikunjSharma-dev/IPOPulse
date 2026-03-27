@@ -187,3 +187,4 @@
 - `2026-03-27 13:19:46 +0530` — add drhp summary benchmark notes
 - `2026-03-27 13:32:21 +0530` — update rss ingestion retry logic
 - `2026-03-27 14:18:49 +0530` — update notes
+- `2026-03-27 14:48:28 +0530` — tighten validation checks
