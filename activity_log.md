@@ -190,3 +190,4 @@
 - `2026-03-27 14:48:28 +0530` — tighten validation checks
 - `2026-03-27 16:13:54 +0530` — clean up terminal dashboard layout
 - `2026-03-27 16:31:59 +0530` — minor cleanup
+- `2026-03-27 16:52:21 +0530` — update rss ingestion retry logic
