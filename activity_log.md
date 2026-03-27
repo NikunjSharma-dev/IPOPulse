@@ -180,3 +180,4 @@
 - `2026-03-26 13:40:52 +0530` — refine sentiment velocity window
 - `2026-03-26 14:42:24 +0530` — adjust xgboost listing gain features
 - `2026-03-26 16:07:13 +0530` — update rss ingestion retry logic
+- `2026-03-27 10:46:24 +0530` — refine sentiment velocity window
