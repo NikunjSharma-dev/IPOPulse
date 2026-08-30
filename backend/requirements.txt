@@ -1,4 +1,4 @@
-# Python dependencies for the IPOVision backend
+# Python dependencies for the IPOPulse backend
 annotated-doc==0.0.4
 annotated-types==0.7.0
 anyio==4.12.0

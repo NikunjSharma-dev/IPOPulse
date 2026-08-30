@@ -38,8 +38,8 @@ export default function MainTabs() {
       <div className="max-w-6xl mx-auto mb-8">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <img src="/web-logo.png" alt="IPOVision" className="h-8 w-8" />
-            <span className="text-2xl font-bold tracking-tight text-white">IPOVision</span>
+            <img src="./web-logo.png" alt="IPOPulse" className="h-8 w-8" />
+            <span className="text-2xl font-bold tracking-tight text-white">IPOPulse</span>
           </div>
           <span className="text-[10px] text-[#2a2a2a] tracking-widest">v0.1.0</span>
         </div>

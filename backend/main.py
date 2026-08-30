@@ -7,18 +7,19 @@ from sector.main import app as sector_app
 from deep.main import app as deep_app
 
 # Main FastAPI application that mounts all microservices
-app = FastAPI(title="Combined IPO Backend", version="1.0.0")
+app = FastAPI(title="IPOPulse Backend", version="1.0.0")
 
 # Add CORS middleware to allow cross-origin requests from frontend
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-    "http://localhost:5173",
-    "http://localhost:5174",
-    "http://127.0.0.1:5173",
-    "http://127.0.0.1:5174",
-    "https://ipo-project-website.vercel.app/",
-],
+        "http://localhost:5173",
+        "http://localhost:5174",
+        "http://127.0.0.1:5173",
+        "http://127.0.0.1:5174",
+        "https://nikunjsharma-dev.github.io",
+        "https://nikunjsharma-dev.github.io/ipo-pulse/",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

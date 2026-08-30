@@ -1,8 +1,8 @@
-# 📈 IPOVision
+# 📈 IPOPulse
 
 <div align="center">
 
-# IPOVision
+# IPOPulse
 
 ### Intelligent IPO Analytics Platform with ML-Based Prediction & Real-Time Sentiment Intelligence
 
@@ -10,7 +10,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-green)
-![React](https://img.shields.io/badge/React-18.2-blue)
+![React](https://img.shields.io/badge/React-19-blue)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange)
 ![WebSockets](https://img.shields.io/badge/WebSockets-Enabled-yellow)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
@@ -21,13 +21,11 @@
 
 # Overview
 
-IPOVision is a modular full-stack IPO analytics platform designed to combine machine learning, sector-aware intelligence, and real-time market sentiment monitoring into a unified financial analytics system.
+IPOPulse is a modular full-stack IPO analytics platform designed to combine machine learning, sector-aware intelligence, and real-time market sentiment monitoring into a unified financial analytics system.
 
 The platform provides multiple independent analysis engines for evaluating IPO performance potential, market conviction, and sector-specific behavior through an interactive React dashboard backed by FastAPI microservices.
 
-WebApp Link - https://ipo-project-website.vercel.app/
-
-Built by **FEC @ Indian Institute of Technology (IIT) Guwahati**
+**Live Website:** https://nikunjsharma-dev.github.io/ipo-pulse/
 
 ---
 
@@ -45,7 +43,7 @@ Built by **FEC @ Indian Institute of Technology (IIT) Guwahati**
 
 # System Architecture
 
-IPOVision follows a modular microservices-inspired architecture to ensure clean separation of concerns and scalable deployment.
+IPOPulse follows a modular microservices-inspired architecture to ensure clean separation of concerns and scalable deployment.
 
 ## 1. Frontend Layer (React + Vite)
 - Interactive multi-tab dashboard UI.
@@ -148,49 +146,36 @@ Realtime React Dashboard
 - Sector-Specific Model Training
 
 ## Deployment
-- Vercel (Frontend)
-- Railway / Render / Hugging Face Spaces (Backend)
-- GitHub Actions Ready
+- GitHub Pages (Frontend CI/CD via GitHub Actions)
+- Render / Hugging Face Spaces / Railway (Backend)
 
 ---
 
 # Project Structure
 
 ```text
-IPO_PROJECT_WEBSITE/
+IPOPULSE/
 │
 ├── backend/
-│   │
 │   ├── app/                     # IPO Evaluator Service
-│   │   ├── services/
-│   │   ├── main.py
-│   │   ├── schemas.py
-│   │   ├── model.pkl
-│   │   └── constants.py
-│   │
 │   ├── deep/                    # Deep Analysis Service
-│   │   ├── services/
-│   │   ├── main.py
-│   │   └── model.pkl
-│   │
 │   ├── sector/                  # Sector-Wise Prediction Service
-│   │   ├── saved_models/
-│   │   └── main.py
-│   │
 │   ├── sentiment/               # Real-Time Sentiment Engine
-│   │   ├── worker.py
-│   │   ├── main.py
-│   │   └── app/
-│   │
+│   ├── Dockerfile
 │   ├── main.py                  # Unified Backend Router
 │   └── requirements.txt
 │
 ├── frontend/
 │   ├── src/
 │   ├── public/
+│   ├── components/
 │   ├── package.json
 │   └── vite.config.js
 │
+├── .github/
+│   └── workflows/
+│       ├── deploy_pages.yml     # Automated GitHub Pages Deployment
+│       └── sync_to_hf.yml       # Hugging Face Spaces Sync
 └── README.md
 ```
 
@@ -249,8 +234,8 @@ POST /sentiment/stop
 ## Clone Repository
 
 ```bash
-git clone https://github.com/Krishieboyy/ipo_project_website.git
-cd ipo_project_website
+git clone https://github.com/NikunjSharma-dev/ipo-pulse.git
+cd ipo-pulse
 ```
 
 ---
@@ -300,19 +285,16 @@ VITE_WS_BASE=ws://localhost:8000
 
 # Deployment
 
-## Frontend Deployment (Vercel)
+## Frontend Deployment (GitHub Pages)
 
-```bash
-npm run build
-```
-
-Deploy the `frontend` directory to Vercel.
+Deployment is automated via GitHub Actions on every push to `main`:
+- **Live URL**: `https://nikunjsharma-dev.github.io/ipo-pulse/`
 
 ---
 
 ## Backend Deployment
 
-### Railway / Render
+### Render / Railway / Hugging Face
 
 ```bash
 uvicorn main:app --host 0.0.0.0 --port $PORT
