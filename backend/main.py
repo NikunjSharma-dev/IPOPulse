@@ -19,6 +19,8 @@ app.add_middleware(
         "http://127.0.0.1:5174",
         "https://nikunjsharma-dev.github.io",
         "https://nikunjsharma-dev.github.io/ipo-pulse/",
+        "https://nikunjsharma-dev.github.io/IPOPulse/",
+        "https://nikunjsharma-dev.github.io/IPOPulse",
     ],
     allow_credentials=True,
     allow_methods=["*"],
